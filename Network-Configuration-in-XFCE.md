@@ -1,0 +1,1 @@
+To configure networks in XFCE (the default desktop environment in both Kali Linux and Parrot OS), right click the network icon on the right side of the taskbar and select edit networks. From here select the network interface you want to edit then hit the gear icon. Go to IPv4, and set up either DHCP addressing or manual addressing.
