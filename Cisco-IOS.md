@@ -1,0 +1,50 @@
+Cisco Internetworking Operating System (IOS) is what Cisco routers and managed switches run for their operating system. It is accessed by interfacing over either a console port on network device or over SSH.
+
+# Interfacing Over a Console Port
+First find a console cable that is compatible with your system. Older systems used an RS232 serial port but newer cables will use USB A or C. The console cable with have one end with an RJ45 port (an "Ethernet" port but not really). Do not plug this cable into an RJ45 Ethernet port as it may damage the port, cable, your computer or all three. 
+
+Once the cable is connected, figure out what "COM" port it is on your Windows system by checking the device manager for serial devices. If you are running Linux there should be a new ttyUSB device in your /dev directory. Open PuTTY and set your connection type to serial then enter in your COM number. Leave the baud rate at 9600. If your router is on, hit enter a few times, enter your password and configure away! <br>
+
+<img width="453" height="449" alt="{A88A9A13-57ED-414C-A4BE-B7AAE7EFFEE3}" src="https://github.com/user-attachments/assets/a5ea5557-3c55-4b33-b55f-e0797d3edeae" />
+
+
+# Changing IP addresses
+First, enable, then enter the configuration terminal.<br>
+
+```
+> en
+# conf t
+```
+
+Now enter your interface that your would like to configure. <br>
+
+```
+(config)# int fa0/0
+```
+
+Now assign its IP address. Don't forget the subnet mask
+
+```
+(config-if)#ip address 192.168.1.250 255.255.255.0
+```
+
+If this is a fresh factory reset of the router, don't forget to initialize the interface.
+
+```
+(config-if)#no shutdown
+```
+
+# Saving Your Configuration
+Use the following command to copy the running configuration into the startup configuration
+
+```
+# copy run start 
+```
+
+# Factory Resetting and Changing The Password 
+
+Because our hardware is not assigned currently, I will have to reset the router's passwords a lot in this course. In order to do this, you have to have console access (not SSH) because you have to modify settings in the boot loader. Start by making a console connection the router, then powering it off. When you power it on, hit control break until you reach the ROMMON mode. Enter `confreg 0x2142` then `reset`. This will make the router always boot with the default settings. On the following boot answer no to all of the questions. Once in enter enable mode then `copy run start`. Your system is now at factory settings but continue with this section.
+
+To change the password, enter the configuration terminal and run `enable secret password123` (imagine password123 is a super secure password). 
+
+Finaly, we have to tell the router to boot from the startup configuration again. In the configuration terminal run `config-register 0x2102`. Then run `exit` to leave then finally `copy run start` one last time. Now your router is fully factory reset with a new password!
