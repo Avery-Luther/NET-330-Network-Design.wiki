@@ -1,4 +1,5 @@
 Welcome to the NET-330-Network-Design Tech Journal!
 # Labs
 * [Lab 1-1 Simple Network Hardware lab](https://github.com/Avery-Luther/NET-330-Network-Design/wiki/Lab-1%E2%80%901-Simple-Network-Hardware-lab)
+* [[Lab 1-3 Packet Tracer Review]] 
 * [[Lab 2-1 Subnet Design]]
