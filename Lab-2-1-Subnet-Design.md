@@ -54,6 +54,13 @@ switch(config)# vlan 110
 switch(config-vlan)# name student
 ```
 ## Cisco IOS commands to set up trunk ports on a switch
+To configure an interface for trunking first go into the configuration terminal, then select the interface or interface range that you want to work with. Finally select the switch port mode to be `dynamic desirable`. This will set the switch port to favor trunking while negotiating switch modes.
+
+```
+switch#conf t
+switch(config)#interface fa 0/1
+switch(config-if)#switchport mode dynamic desirable 
+```
 
 ## Configuring interfaces in ranges
 To configure interfaces in a range, add `range` into your command and specify a range with `-`.
