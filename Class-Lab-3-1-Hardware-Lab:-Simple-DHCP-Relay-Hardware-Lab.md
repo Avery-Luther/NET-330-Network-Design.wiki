@@ -1,5 +1,11 @@
 In this lab I worked with Riley Bashaw, KCMalinda Hlordsz, Mila Delmas, Nilufer Gungor, and Laura Thomas-Roy to rebuild the same network that we did in the last hardware lab, but with the Skiff server as a DHCP server. Here is the network diagram that we were asked to recreate: <br>
 <img width="795" height="557" alt="image" src="https://github.com/user-attachments/assets/591aef21-5daf-4b5e-b64f-320b53178863" /><br>
+# Deliverables
+## A screenshot of `ip addr` on the Foster machine
+<img width="622" height="436" alt="{3334BD4D-68DF-4BC7-905C-20B4BD9E757F}" src="https://github.com/user-attachments/assets/23c6cf38-1180-4906-a80d-a610af842346" />
+## A screenshot of /var/lib/dhcp/dhcpd.leases on the Skiff server 
+<img width="683" height="362" alt="{6F740ECE-E9C5-4D89-95AA-3D83A4D0D5C6}" src="https://github.com/user-attachments/assets/28cca147-061d-434b-a980-d866fc1c364c" />
+
 
 # Steps
 1. Configure the router over the console port<br>
