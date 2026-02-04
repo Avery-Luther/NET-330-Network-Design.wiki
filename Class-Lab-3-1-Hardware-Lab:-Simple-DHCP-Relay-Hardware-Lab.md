@@ -17,6 +17,7 @@ In this lab I worked with Riley Bashaw, KCMalinda Hlordsz, Mila Delmas, Nilufer 
 5. Configure DHCP<br>
     a. Edit /etc/default/isc-dhcp-server to read `update line to INTERFACESv4="eth0"`<br>
     b. Edit /etc/dhcp/dhcpd.conf to reflect these subnets:<br>
+
 ```
 subnet 192.168.1.0 netmask 255.255.255.0 {
 range 192.168.1.200 192.168.1.205;
@@ -26,10 +27,14 @@ subnet 192.168.3.0 netmask 255.255.255.0 {
 range 192.168.3.200 192.168.3.205;
 option routers 192.168.3.1;
 }
-``` <br>
-    c. Restart DHCPD `sudo systemctl restart isc-dhcp-server`<br>
-    d. Check the status of DHCPD `systemctl startus isc-dhcp-server`. You should see `active (running)` in the output.<br>
+
+``` 
+<br>
+    c. Restart DHCPD: sudo systemctl restart isc-dhcp-server <br>
+    d. Check the status of DHCPD: systemctl startus isc-dhcp-server. You should see active (running) in the output.<br>
 5. Configure the DHCP relay on the router<br>
+<br>
+
 ```
 router> en
 router# conf t
@@ -40,6 +45,7 @@ router(config)# exit
 router(config)# exit
 router# copy run start
 ```
+
 6. Test DHCP on the Foster system
     a. Make sure you are getting an automatic address and restart the interface<br>
     b. Try pinging the dhcp server<br>
