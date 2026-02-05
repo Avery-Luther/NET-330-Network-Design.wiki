@@ -4,6 +4,7 @@ Welcome to the NET-330-Network-Design Tech Journal!
 * [[Lab 1-3 Packet Tracer Review]] 
 * [[Lab 2-1 Subnet Design]]
 * [[Class Lab 3-1 Hardware Lab: Simple DHCP Relay Hardware Lab]]
+* [[Class Lab 4-1 Hardware Lab: Small Enterprise-Hardware]]
 
 # New Things
 * [[Fixing an Ancient Kali Live Boot Stick]]
