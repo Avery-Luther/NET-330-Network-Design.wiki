@@ -42,4 +42,4 @@ Website Access:<br>
 <img width="715" height="696" alt="{BDDBACC5-893E-4843-A6B5-1C624C3A1023}" src="https://github.com/user-attachments/assets/7ebb4290-d05a-40bd-9ad8-a20c3e20c0e8" />
 
 ## Notes
-Step 4.2 in the lab instructions is intentionally incorrect stating that a trunk port is not needed between the two switches when it is.
+Step 4.2 in the lab instructions is intentionally incorrect stating that a trunk port is not needed between the two switches when it is. Otherwise this lab was relatively simple with nothing new from previous labs other than DNS. One issue I had was that I mistyped the ip helper-address for every vlan typing 10.24.1.3 instead of 10.24.7.3. I figured out what I was doing wrong by utilizing the simulation mode while filtering only for DHCP to narrow it down to the MLS. From there I checked my configuration and noticed my mistake.
