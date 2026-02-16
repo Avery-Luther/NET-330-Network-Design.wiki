@@ -12,7 +12,7 @@ Run the following commands for each user VLAN. This will set up a DHCP relay for
 switch> en
 switch# conf t
 switch(config)# interface vlan 100
-switch(config-if)# ip helper address 10.24.10.2
+switch(config-if)# ip helper-address 10.24.10.2
 
 ```
 4. Enable DHCP on all of the clients<br>
