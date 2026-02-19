@@ -8,6 +8,7 @@ Welcome to the NET-330-Network-Design Tech Journal!
 * [[Class Lab 4-1 Hardware Lab: Small Enterprise-Hardware]]
 * [[Lab 5-1 Small Enterprise-Class Lab]]
 * [[Lab 6-1 NAT Configuration: Static NAT]]
+* [[Lab 6-2 NAT Configuration: PAT]]
 
 # New Things
 * [[Fixing an Ancient Kali Live Boot Stick]]
