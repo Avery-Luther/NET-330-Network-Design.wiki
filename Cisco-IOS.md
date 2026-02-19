@@ -48,3 +48,23 @@ Because our hardware is not assigned currently, I will have to reset the router'
 To change the password, enter the configuration terminal and run `enable secret password123` (imagine password123 is a super secure password). 
 
 Finaly, we have to tell the router to boot from the startup configuration again. In the configuration terminal run `config-register 0x2102`. Then run `exit` to leave then finally `copy run start` one last time. Now your router is fully factory reset with a new password!
+
+# NAT
+### Setting NAT Interfaces
+
+The way you set NAT interfaces is by setting physical interfaces to "inside" and "outside" networks for your LAN and WAN respectively. 
+
+```
+Router(config)#int fa 0/0
+Router(config-if)#ip nat inside
+Router(config-if)#exit
+Router(config)#int fa 0/1
+Router(config-if)#ip nat outside
+```
+
+### Setting Static NAT
+For static routes, you need to set the NAT interface, specify a static route, then the translated address for the local server, then the address that will be accessible from the outside network. This is the example from Lab 6-1 where a server on the local network at 10.0.0.2, needed to be accessible from other networks as 50.0.0.1. 
+
+```
+R1(config)#ip nat inside source static 10.0.0.2 50.0.0.1
+```
