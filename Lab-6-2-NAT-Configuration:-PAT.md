@@ -44,3 +44,6 @@ Once hosts start using the translation, we can see the translations by running t
 ```
 router1#show ip nat translations
 ```
+
+# Relevant Pages
+* [[Cisco IOS]]
