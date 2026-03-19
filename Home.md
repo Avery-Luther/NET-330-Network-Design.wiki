@@ -10,6 +10,6 @@ Welcome to the NET-330-Network-Design Tech Journal!
 * [[Lab 6-1 NAT Configuration: Static NAT]]
 * [[Lab 6-2 NAT Configuration: PAT]]
 * [[Class Lab 7-1 Distribution]]
-
+* [[Lab 8-1 OSPF]]
 # New Things
 * [[Fixing an Ancient Kali Live Boot Stick]]
