@@ -109,3 +109,14 @@ Once hosts start using the translation, we can see the translations by running t
 ```
 router1#show ip nat translations
 ```
+# OSPF
+To configure IOS on your router, start by entering the OSPF instance.
+```
+Router(config)# router ospf 1
+Router(config-router)#
+```
+Now enter in all of the attached networks that you want to be advertised.
+```
+Router(config-router)# network NETWORK_ADDRESS WILDCARD_ADDRESS area AREA NUMBER
+Router(config-router)# network 10.24.40.0 0.0.0.255 area 0
+```
