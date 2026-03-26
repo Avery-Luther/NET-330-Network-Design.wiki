@@ -120,3 +120,22 @@ Now enter in all of the attached networks that you want to be advertised.
 Router(config-router)# network NETWORK_ADDRESS WILDCARD_ADDRESS area AREA NUMBER
 Router(config-router)# network 10.24.40.0 0.0.0.255 area 0
 ```
+# BGP 
+First go into bgp configuration mode with a specified AS number.
+```
+router(config)#router bgp AS_NUMBER
+router(config)#router bgp 1010
+router(config-router)#
+```
+Next specify any neighboring routers with their IP address and as numbers.
+```
+router(config-router)#neighbor REMOTE_RT_IP remote-as REMOTE_RT_AS
+router(config-router)#neighbor 192.168.2.1 remote-as 3033
+router(config-router)#neighbor 192.168.3.2 remote-as 2054
+```
+Finally add any networks that you might want to advertise to those neighbors.
+```
+router(config-router)#network NETWORK_ADDR mask NET_MASK
+router(config-router)#network 192.168.2.0 mask 255.255.255.252
+router(config-router)#network 192.168.3.0 mask 255.255.255.252
+```
